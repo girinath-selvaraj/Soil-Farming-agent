@@ -1,0 +1,46 @@
+[debug] [2025-11-30T14:19:02.211Z] ----------------------------------------------------------------------
+[debug] [2025-11-30T14:19:02.214Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\visal\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js serve
+[debug] [2025-11-30T14:19:02.215Z] CLI Version:   14.26.0
+[debug] [2025-11-30T14:19:02.215Z] Platform:      win32
+[debug] [2025-11-30T14:19:02.215Z] Node Version:  v22.15.0
+[debug] [2025-11-30T14:19:02.215Z] Time:          Sun Nov 30 2025 19:49:02 GMT+0530 (India Standard Time)
+[debug] [2025-11-30T14:19:02.215Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-11-30T14:19:02.475Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-30T14:19:02.475Z] > authorizing via signed-in user (visalakshik08@gmail.com)
+[debug] [2025-11-30T14:19:02.475Z] [iam] checking project soil-farming-agent-5d0e8 for permissions ["firebase.projects.get"]
+[debug] [2025-11-30T14:19:02.477Z] Checked if tokens are valid: true, expires at: 1764514882279
+[debug] [2025-11-30T14:19:02.477Z] Checked if tokens are valid: true, expires at: 1764514882279
+[debug] [2025-11-30T14:19:02.478Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/soil-farming-agent-5d0e8:testIamPermissions [none]
+[debug] [2025-11-30T14:19:02.478Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/soil-farming-agent-5d0e8:testIamPermissions x-goog-quota-user=projects/soil-farming-agent-5d0e8
+[debug] [2025-11-30T14:19:02.478Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/soil-farming-agent-5d0e8:testIamPermissions {"permissions":["firebase.projects.get"]}
+[debug] [2025-11-30T14:19:14.560Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/soil-farming-agent-5d0e8:testIamPermissions 200
+[debug] [2025-11-30T14:19:14.561Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/soil-farming-agent-5d0e8:testIamPermissions {"permissions":["firebase.projects.get"]}
+[debug] [2025-11-30T14:19:14.562Z] Checked if tokens are valid: true, expires at: 1764514882279
+[debug] [2025-11-30T14:19:14.562Z] Checked if tokens are valid: true, expires at: 1764514882279
+[debug] [2025-11-30T14:19:14.562Z] >>> [apiv2][query] GET https://cloudresourcemanager.googleapis.com/v1/projects/soil-farming-agent-5d0e8 [none]
+[debug] [2025-11-30T14:19:16.374Z] <<< [apiv2][status] GET https://cloudresourcemanager.googleapis.com/v1/projects/soil-farming-agent-5d0e8 200
+[debug] [2025-11-30T14:19:16.374Z] <<< [apiv2][body] GET https://cloudresourcemanager.googleapis.com/v1/projects/soil-farming-agent-5d0e8 {"projectNumber":"423598344830","projectId":"soil-farming-agent-5d0e8","lifecycleState":"ACTIVE","name":"Soil Farming Agent","labels":{"firebase":"enabled","firebase-core":"disabled"},"createTime":"2025-11-26T15:13:54.545872Z"}
+[info] 
+[info] === Serving from 'E:\Intership\Soil-Farming-Agent'...
+[info] 
+[debug] [2025-11-30T14:19:16.379Z] Checked if tokens are valid: true, expires at: 1764514882279
+[debug] [2025-11-30T14:19:16.379Z] Checked if tokens are valid: true, expires at: 1764514882279
+[debug] [2025-11-30T14:19:16.379Z] >>> [apiv2][query] GET https://firebasehosting.googleapis.com/v1beta1/projects/soil-farming-agent-5d0e8/sites 
+[debug] [2025-11-30T14:19:27.273Z] <<< [apiv2][status] GET https://firebasehosting.googleapis.com/v1beta1/projects/soil-farming-agent-5d0e8/sites 200
+[debug] [2025-11-30T14:19:27.273Z] <<< [apiv2][body] GET https://firebasehosting.googleapis.com/v1beta1/projects/soil-farming-agent-5d0e8/sites {"sites":[{"name":"projects/soil-farming-agent-5d0e8/sites/soil-farming-agent-5d0e8","defaultUrl":"https://soil-farming-agent-5d0e8.web.app","type":"DEFAULT_SITE"}]}
+[debug] [2025-11-30T14:19:27.274Z] Checked if tokens are valid: true, expires at: 1764514882279
+[debug] [2025-11-30T14:19:27.274Z] Checked if tokens are valid: true, expires at: 1764514882279
+[debug] [2025-11-30T14:19:27.274Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/soil-farming-agent-5d0e8/webApps/-/config [none]
+[debug] [2025-11-30T14:19:34.597Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/soil-farming-agent-5d0e8/webApps/-/config 200
+[debug] [2025-11-30T14:19:34.597Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/soil-farming-agent-5d0e8/webApps/-/config {"projectId":"soil-farming-agent-5d0e8","appId":"1:423598344830:web:e807adf06758229d97e62f","storageBucket":"soil-farming-agent-5d0e8.firebasestorage.app","apiKey":"AIzaSyCoZAhfqasWRuBl-iVsN-8vYYVk72a7HHI","authDomain":"soil-farming-agent-5d0e8.firebaseapp.com","messagingSenderId":"423598344830","projectNumber":"423598344830","version":"2"}
+[debug] [2025-11-30T14:19:34.614Z] Checked if tokens are valid: true, expires at: 1764514882279
+[debug] [2025-11-30T14:19:34.614Z] Checked if tokens are valid: true, expires at: 1764514882279
+[debug] [2025-11-30T14:19:34.615Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/soil-farming-agent-5d0e8 [none]
+[debug] [2025-11-30T14:19:35.275Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/soil-farming-agent-5d0e8 200
+[debug] [2025-11-30T14:19:35.275Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/soil-farming-agent-5d0e8 {"projectId":"soil-farming-agent-5d0e8","projectNumber":"423598344830","displayName":"Soil Farming Agent","name":"projects/soil-farming-agent-5d0e8","resources":{"hostingSite":"soil-farming-agent-5d0e8"},"state":"ACTIVE","etag":"1_ad1fce7e-ad99-4dad-9a18-6fd338f2a2f6"}
+[info] i  hosting[soil-farming-agent-5d0e8]: Serving hosting files from: public {"metadata":{"emulator":{"name":"hosting"},"message":"Serving hosting files from: \u001b[1mpublic\u001b[22m"}}
+[info] +  hosting[soil-farming-agent-5d0e8]: Local server: http://localhost:5000 {"metadata":{"emulator":{"name":"hosting"},"message":"Local server: \u001b[4m\u001b[1mhttp://localhost:5000\u001b[22m\u001b[24m"}}
+[info] i  hosting: ::1 - - [30/Nov/2025:14:19:52 +0000] "GET / HTTP/1.1" 200 477 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36" {"metadata":{"emulator":{"name":"hosting"},"message":"::1 - - [30/Nov/2025:14:19:52 +0000] \"GET / HTTP/1.1\" 200 477 \"-\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36\""}}
+[info] i  hosting: ::1 - - [30/Nov/2025:14:20:19 +0000] "GET / HTTP/1.1" 200 477 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36" {"metadata":{"emulator":{"name":"hosting"},"message":"::1 - - [30/Nov/2025:14:20:19 +0000] \"GET / HTTP/1.1\" 200 477 \"-\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36\""}}
+[info] i  hosting: ::1 - - [30/Nov/2025:14:20:20 +0000] "GET / HTTP/1.1" 200 477 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36" {"metadata":{"emulator":{"name":"hosting"},"message":"::1 - - [30/Nov/2025:14:20:20 +0000] \"GET / HTTP/1.1\" 200 477 \"-\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36\""}}
